@@ -82,3 +82,25 @@ jupyter notebook NN_Cracked_Classification.ipynb
 ## 👨‍💻 Authors
 
 **Ammar Abdelfattah & project team** — Faculty of Engineering, New Ismailia National University (NINU).
+
+
+---
+
+## 📸 Project Snapshot
+
+<p align="center">
+  <a href="https://marbdalftah72-spec.github.io/portfolio/">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=180&section=header&text=Neural%20Network&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=PyTorch%20%7C%20CNN%20%7C%20BiLSTM%20%7C%20MobileNetV2&descAlignY=58&descSize=16" alt="Neural Network project cover" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/marbdalftah72-spec/Neural-Network">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=Neural-Network&theme=tokyonight&hide_border=true" alt="Neural Network repository card" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://marbdalftah72-spec.github.io/portfolio/">🌐 Portfolio</a> ·
+  <a href="https://github.com/marbdalftah72-spec">🐙 GitHub Profile</a>
+</p>
